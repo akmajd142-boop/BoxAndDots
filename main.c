@@ -41,7 +41,7 @@ int main(void) {
     initBoard(&board);
 
     int r1, c1, r2, c2;
-
+    printf("\n\n");
     printBoard(&board);
     printScores(&board);
 
