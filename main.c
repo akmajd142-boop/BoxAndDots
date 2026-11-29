@@ -1,5 +1,6 @@
 
 #include <stdio.h>
+#include <time.h>
 #include "game.h"
 #include "display.h"
 #include "input.h"
@@ -30,6 +31,7 @@ int selectGameMode(void) {
 }
 
 int main(void) {
+    srand(time(NULL));
     int mode = selectGameMode();
 
     if (mode == 0) {
