@@ -1,4 +1,4 @@
-
+#include <stdlib.h>
 #include <stdio.h>
 #include <time.h>
 #include "game.h"
@@ -16,7 +16,7 @@ int selectGameMode(void) {
         printf("1. Player vs Player\n");
         printf("2. Player vs Bot\n");
         printf("Select game mode: ");
-
+        fflush(stdout);
         if (!fgets(line, sizeof(line), stdin)) {
             return 0;
         }
